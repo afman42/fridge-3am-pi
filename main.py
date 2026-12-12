@@ -190,6 +190,9 @@ def scene():
         rect(207, yy + 3, 582, 4, (245, 255, 247))
     # Top: milk is the lookout, swinging a torch across the egg witnesses.
     polygon([(347, 260), (687, 177), (666, 331)], (247, 245, 187))
+    for ax, ay, bx, by in ((347, 260, 687, 177), (687, 177, 666, 331),
+                          (666, 331, 347, 260)):
+        line(ax, ay, bx, by, (223, 183, 75), 8)
     polygon([(347, 260), (668, 211), (655, 309)], (255, 249, 203))
     line(252, 316, 244, 334, width=7)
     line(303, 316, 314, 334, width=7)
@@ -259,11 +262,11 @@ def scene():
     oval(224, 405, 12, 20, (206, 222, 224), 4)
     line(366, 517, 388, 533, width=8)
     line(388, 533, 410, 528, width=8)
-    # Just three dots: a small speech bubble, no explanatory copy.
-    poly([(336, 424), (331, 442), (361, 422)], WHITE, 4)
-    box(291, 370, 131, 58, WHITE, 24, 5)
-    for xx in (326, 355, 384):
-        circle(xx, 398, 6, INK)
+    # Three bold dots in an oversized bubble, readable at thumbnail size.
+    poly([(335, 428), (331, 445), (365, 427)], WHITE, 5)
+    box(280, 366, 173, 67, WHITE, 27, 6)
+    for xx in (319, 366, 413):
+        circle(xx, 399, 10, INK)
     # Cake quietly hides the evidence: fork behind its back and a big bite.
     line(541, 531, 568, 549, width=8)
     line(568, 549, 576, 523, width=8)
@@ -281,9 +284,9 @@ def scene():
     line(502, 445, 506, 437, (69, 121, 78), 4)
     circle(551, 488, 24, INK)
     circle(554, 485, 23, (215, 242, 240))
-    eyes(460, 517, 35, 13, -5, -1)
-    line(448, 494, 469, 498, width=5)
-    line(484, 498, 504, 491, width=5)
+    eyes(457, 517, 43, 18, -7, -1)
+    line(440, 490, 471, 495, width=6)
+    line(486, 495, 516, 487, width=6)
     line(481, 547, 496, 543, width=5)
     # Cheese is unconvinced. Crossed arms form a conspicuous X.
     line(639, 558, 629, 580, width=7)
